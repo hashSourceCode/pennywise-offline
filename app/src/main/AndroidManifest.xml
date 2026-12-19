@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
 
     <!-- SMS Permissions for reading and receiving transaction messages -->
     <!-- Shake to hide amounts: a short buzz confirms the shake. Install-time, no prompt. -->
@@ -15,7 +16,6 @@
     <uses-feature android:name="android.hardware.telephony" android:required="false" />
 
     <!-- Internet permission for downloading AI model -->
-    <uses-permission android:name="android.permission.INTERNET" />
 
     <!-- AI access: a user-started, timed session that keeps a line open to the relay (ADR 0002) -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
